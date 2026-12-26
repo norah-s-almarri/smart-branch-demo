@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Smart Branch | Community Desk</title><link rel="stylesheet" href="style.css">
+<header>Smart Branch <small>Community desk / simulation</small></header>
+<h1>One desk, one shared schedule.</h1>Switch between visitor and staff tasks in this fictional service centre.
+<main><section><small>01 / Visitor</small><h2>Reserve a visit</h2>
+<form><label>Service<select id="service"><option>Library card</option><option>Workshop pass</option><option>Room enquiry</option></select></label>
+<label>Available time today<select id="time"></select></label><button id="book">Reserve slot</button></form>
+<output id="message"></output></section>
+<section><small>02 / Staff</small><h2 id="count"></h2><div id="list"></div></section></main>
+<footer>Sample schedule · No personal data · Resets on reload<button id="reset">Reset demo</button></footer>
+<script src="app.js"></script></html>
